@@ -113,10 +113,10 @@
       "fecha": "2026-11-30",
       "archivo_original": "data/listas/lista_2026-11-30.xls",
       "archivo_normalizado": "data/normalizados/lista_2026-11-30.csv",
-      "nombre_original": "exclusiva 301126.xls",
+      "nombre_original": "exclusiva 301126 (1).xls",
       "productos": 1160,
       "sha256": "c0bf5f6d6db3bcde49fc6530c603a27f484f95eb0dffc22fb6dcf0f1ff173eeb",
-      "cargado_el": "2026-12-01T19:15:00"
+      "cargado_el": "2026-12-03T15:38:58"
     }
   ]
 }
